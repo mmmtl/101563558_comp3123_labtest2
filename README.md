@@ -89,7 +89,7 @@ this service it is required to create an account (also free btw).
 #### Searching by city, Ottawa
 ![Screenshot of Ottawa as input](img/sc2_search1.png)
 
-#### Output from searching for Ottawa's weather conditon
+#### Output from searching for Ottawa's weather condition
 ![Screenshot of output for Ottawa](img/sc3_output1.png)
 
 #### Searching by city, Toronto
