@@ -95,5 +95,5 @@ this service it is required to create an account (also free btw).
 #### Searching by city, Toronto
 ![Screenshot of Toronto as input](img/sc4_search2.png)
 
-#### Output from searching for Toronto's weather conditon
+#### Output from searching for Toronto's weather condition
 ![Screenshot of output for Toronto](img/sc5_output2.png)
