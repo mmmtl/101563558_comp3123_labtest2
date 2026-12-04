@@ -68,3 +68,32 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+### Description
+
+In this repository you will find the solution for COMP 3123's Lab Test 2. It is in short, a simple weather application.
+Users can search by city and a simple display of weather data is shown by fetching from OpenWeather Map API.
+
+
+### What API was used?
+
+Data was fetched from the [OpenWeather Map API](https://openweathermap.org/). It offers a free API key. However, to use 
+this service it is required to create an account (also free btw). 
+
+
+### Output screenshots
+#### Main page, showing a search input form and its respective button
+![Screenshot of the main page](img/sc1_mainpage.png)
+
+#### Searching by city, Ottawa
+![Screenshot of Ottawa as input](img/sc2_search1.png)
+
+#### Output from searching for Ottawa's weather conditon
+![Screenshot of output for Ottawa](img/sc3_output1.png)
+
+#### Searching by city, Toronto
+![Screenshot of Toronto as input](img/sc4_search2.png)
+
+#### Output from searching for Toronto's weather conditon
+![Screenshot of output for Toronto](img/sc5_output2.png)
